@@ -5,3 +5,4 @@ dot 2
 dot 3
 dot 4
 dot 5
+dot 6
