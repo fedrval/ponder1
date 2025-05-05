@@ -6,3 +6,4 @@ dot 3
 dot 4
 dot 5
 dot 6
+dot 7
